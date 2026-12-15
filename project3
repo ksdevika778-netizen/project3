@@ -1,0 +1,1065 @@
+< !DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>StepStyle Shoes — premium footwear</title>< !-- Font Awesome for icons (free) --><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"><style>* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+:root {
+    --black: #111111;
+    --dark-grey: #1e1e1e;
+    --mid-grey: #3a3a3a;
+    --soft-grey: #e0e0e0;
+    --light-grey: #f5f5f5;
+    --white: #ffffff;
+    --accent: #111111;
+    --sale-red: #c0392b;
+    --star-gold: #f1c40f;
+    --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.05);
+    --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.1);
+    --shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.15);
+    --radius-card: 16px;
+    --radius-btn: 40px;
+    --transition: 0.2s ease;
+}
+
+body {
+    background-color: var(--white);
+    color: var(--black);
+    line-height: 1.5;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* HEADER & NAVIGATION */
+.top-bar {
+    background: var(--black);
+    color: var(--white);
+    font-size: 0.8rem;
+    padding: 8px 5%;
+    text-align: center;
+    letter-spacing: 0.5px;
+    word-spacing: 2px;
+}
+
+header {
+    background: var(--white);
+    box-shadow: var(--shadow-sm);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    padding: 0.8rem 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+    border-bottom: 1px solid var(--soft-grey);
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: 800;
+    letter-spacing: -1px;
+    color: var(--black);
+    text-decoration: none;
+}
+
+.logo span {
+    font-weight: 300;
+    color: var(--mid-grey);
+}
+
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem 1.4rem;
+    align-items: center;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--dark-grey);
+    font-weight: 500;
+    font-size: 0.95rem;
+    transition: var(--transition);
+    white-space: nowrap;
+    border-bottom: 2px solid transparent;
+    padding-bottom: 4px;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    border-bottom-color: var(--black);
+}
+
+.header-icons {
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+}
+
+.header-icons a {
+    color: var(--black);
+    font-size: 1.2rem;
+    position: relative;
+    transition: var(--transition);
+}
+
+.header-icons a:hover {
+    opacity: 0.7;
+}
+
+.cart-count {
+    position: absolute;
+    top: -8px;
+    right: -12px;
+    background: var(--black);
+    color: var(--white);
+    font-size: 0.65rem;
+    font-weight: 700;
+    padding: 2px 6px;
+    border-radius: 50%;
+    min-width: 18px;
+    text-align: center;
+}
+
+/* MAIN CONTENT */
+main {
+    flex: 1;
+    padding: 2rem 5% 3rem;
+    max-width: 1400px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+/* HERO SECTION */
+.hero {
+    background: var(--light-grey);
+    border-radius: 32px;
+    padding: 3rem 4rem;
+    margin-bottom: 3rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 2rem;
+    box-shadow: var(--shadow-sm);
+}
+
+.hero-text h1 {
+    font-size: 3rem;
+    font-weight: 800;
+    letter-spacing: -2px;
+    line-height: 1.2;
+    margin-bottom: 0.8rem;
+    max-width: 500px;
+}
+
+.hero-text p {
+    color: var(--mid-grey);
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+    max-width: 400px;
+}
+
+.btn-primary {
+    background: var(--black);
+    color: var(--white);
+    border: none;
+    padding: 0.9rem 2.2rem;
+    border-radius: var(--radius-btn);
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: var(--transition);
+    display: inline-block;
+    text-decoration: none;
+    border: 1px solid var(--black);
+}
+
+.btn-primary:hover {
+    background: var(--dark-grey);
+    transform: scale(1.02);
+}
+
+.btn-outline {
+    background: transparent;
+    color: var(--black);
+    border: 1px solid var(--black);
+    padding: 0.8rem 2rem;
+    border-radius: var(--radius-btn);
+    font-weight: 600;
+    cursor: pointer;
+    transition: var(--transition);
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn-outline:hover {
+    background: var(--black);
+    color: var(--white);
+}
+
+.hero-image {
+    font-size: 8rem;
+    background: var(--white);
+    padding: 1.5rem 2rem;
+    border-radius: 50%;
+    box-shadow: var(--shadow-md);
+    transform: rotate(10deg);
+}
+
+/* SECTION TITLES */
+.section-title {
+    font-size: 2rem;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    margin: 2.5rem 0 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    justify-content: space-between;
+}
+
+.section-title a {
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: var(--mid-grey);
+    text-decoration: none;
+    border-bottom: 1px solid var(--mid-grey);
+}
+
+/* FILTERS / SEARCH BAR */
+.filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    align-items: center;
+    justify-content: space-between;
+    background: var(--light-grey);
+    padding: 1rem 1.5rem;
+    border-radius: 60px;
+    margin-bottom: 2rem;
+}
+
+.search-wrapper {
+    display: flex;
+    align-items: center;
+    background: var(--white);
+    border-radius: 40px;
+    padding: 0.4rem 0.4rem 0.4rem 1.2rem;
+    box-shadow: var(--shadow-sm);
+    flex: 1 1 250px;
+}
+
+.search-wrapper input {
+    border: none;
+    outline: none;
+    padding: 0.7rem 0.5rem;
+    font-size: 0.95rem;
+    flex: 1;
+    background: transparent;
+}
+
+.search-wrapper button {
+    background: var(--black);
+    border: none;
+    color: var(--white);
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: var(--transition);
+    font-size: 1rem;
+}
+
+.filter-tabs {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.filter-tab {
+    background: transparent;
+    border: 1px solid var(--soft-grey);
+    padding: 0.5rem 1.2rem;
+    border-radius: 40px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: var(--transition);
+    color: var(--dark-grey);
+}
+
+.filter-tab.active,
+.filter-tab:hover {
+    background: var(--black);
+    color: var(--white);
+    border-color: var(--black);
+}
+
+/* PRODUCT GRID */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 2rem 1.5rem;
+    margin-top: 1.5rem;
+}
+
+.product-card {
+    background: var(--white);
+    border-radius: var(--radius-card);
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+    transition: transform 0.25s, box-shadow 0.25s;
+    border: 1px solid var(--soft-grey);
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+.product-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-lg);
+}
+
+.product-badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: var(--sale-red);
+    color: var(--white);
+    font-weight: 700;
+    font-size: 0.7rem;
+    padding: 4px 10px;
+    border-radius: 30px;
+    letter-spacing: 0.5px;
+    z-index: 2;
+}
+
+.wishlist-btn {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background: rgba(255, 255, 255, 0.9);
+    border: none;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: var(--transition);
+    z-index: 2;
+    color: var(--mid-grey);
+    box-shadow: var(--shadow-sm);
+}
+
+.wishlist-btn.active {
+    color: var(--sale-red);
+}
+
+.product-image {
+    background: var(--light-grey);
+    padding: 2rem 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 4.5rem;
+    transition: var(--transition);
+    min-height: 180px;
+    color: var(--dark-grey);
+}
+
+.product-card:hover .product-image {
+    background: #eaeaea;
+}
+
+.product-info {
+    padding: 1.2rem 1rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    flex: 1;
+}
+
+.product-category {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--mid-grey);
+    font-weight: 500;
+}
+
+.product-name {
+    font-weight: 700;
+    font-size: 1.1rem;
+    letter-spacing: -0.3px;
+    line-height: 1.3;
+}
+
+.product-price {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin-top: 0.2rem;
+}
+
+.current-price {
+    font-weight: 700;
+    font-size: 1.2rem;
+    color: var(--black);
+}
+
+.old-price {
+    font-size: 0.9rem;
+    text-decoration: line-through;
+    color: #888;
+}
+
+.product-actions {
+    display: flex;
+    gap: 0.5rem;
+    margin-top: 0.8rem;
+    align-items: center;
+}
+
+.size-select {
+    padding: 0.45rem 0.8rem;
+    border-radius: 30px;
+    border: 1px solid var(--soft-grey);
+    background: var(--white);
+    font-size: 0.8rem;
+    cursor: pointer;
+    flex: 1;
+    max-width: 90px;
+}
+
+.add-to-cart-btn {
+    background: var(--black);
+    color: var(--white);
+    border: none;
+    padding: 0.6rem 1rem;
+    border-radius: 40px;
+    font-weight: 600;
+    font-size: 0.8rem;
+    cursor: pointer;
+    transition: var(--transition);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.3rem;
+    flex: 1;
+    white-space: nowrap;
+}
+
+.add-to-cart-btn:hover {
+    background: var(--dark-grey);
+}
+
+/* CART PAGE / MODAL? Using inline cart page layout */
+.cart-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    margin-top: 1.5rem;
+}
+
+.cart-items {
+    flex: 2 1 500px;
+}
+
+.cart-summary {
+    flex: 1 1 300px;
+    background: var(--light-grey);
+    border-radius: var(--radius-card);
+    padding: 2rem;
+    height: fit-content;
+    position: sticky;
+    top: 100px;
+}
+
+.cart-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1.2rem 0;
+    border-bottom: 1px solid var(--soft-grey);
+}
+
+.cart-item-image {
+    font-size: 2.5rem;
+    background: var(--light-grey);
+    width: 70px;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+}
+
+.cart-item-details {
+    flex: 1;
+}
+
+.cart-item-title {
+    font-weight: 600;
+}
+
+.cart-item-meta {
+    font-size: 0.8rem;
+    color: var(--mid-grey);
+}
+
+.cart-item-price {
+    font-weight: 700;
+}
+
+.remove-item {
+    background: transparent;
+    border: none;
+    color: var(--mid-grey);
+    cursor: pointer;
+    font-size: 1.2rem;
+    transition: var(--transition);
+}
+
+.remove-item:hover {
+    color: var(--sale-red);
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    margin: 1rem 0;
+}
+
+.summary-total {
+    font-weight: 800;
+    font-size: 1.3rem;
+    border-top: 1px solid var(--soft-grey);
+    padding-top: 1rem;
+}
+
+/* PRODUCT DETAIL (Simulated) */
+.product-detail-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 3rem;
+    margin-top: 1rem;
+}
+
+.detail-image {
+    flex: 1 1 350px;
+    background: var(--light-grey);
+    border-radius: 32px;
+    padding: 3rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 10rem;
+}
+
+.detail-info {
+    flex: 1 1 400px;
+}
+
+.detail-info h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.detail-price {
+    font-size: 2rem;
+    font-weight: 700;
+    margin: 1rem 0;
+}
+
+.size-options {
+    display: flex;
+    gap: 0.8rem;
+    flex-wrap: wrap;
+    margin: 1.5rem 0;
+}
+
+.size-btn {
+    background: var(--white);
+    border: 1px solid var(--soft-grey);
+    border-radius: 30px;
+    padding: 0.6rem 1.4rem;
+    cursor: pointer;
+    font-weight: 500;
+    transition: var(--transition);
+}
+
+.size-btn.active {
+    background: var(--black);
+    color: var(--white);
+    border-color: var(--black);
+}
+
+/* CONTACT & ABOUT */
+.info-page {
+    max-width: 800px;
+    margin: 2rem auto;
+    text-align: center;
+}
+
+.info-page h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.contact-grid {
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 3rem 0;
+}
+
+.contact-card {
+    background: var(--light-grey);
+    padding: 2rem;
+    border-radius: var(--radius-card);
+    flex: 1 1 200px;
+    min-width: 200px;
+}
+
+.contact-card i {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+/* FOOTER */
+footer {
+    background: var(--black);
+    color: var(--white);
+    padding: 2rem 5%;
+    margin-top: 3rem;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+footer a {
+    color: var(--soft-grey);
+    text-decoration: none;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 0.8rem;
+    }
+
+    .hero {
+        padding: 2rem;
+        text-align: center;
+        justify-content: center;
+    }
+
+    .hero-text h1 {
+        font-size: 2.2rem;
+    }
+
+    .hero-image {
+        font-size: 5rem;
+    }
+
+    .section-title {
+        font-size: 1.6rem;
+    }
+
+    .filter-bar {
+        border-radius: 20px;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    }
+
+    .product-image {
+        font-size: 3rem;
+        min-height: 130px;
+    }
+
+    .add-to-cart-btn {
+        font-size: 0.7rem;
+        padding: 0.5rem;
+    }
+}
+
+/* utility */
+.hidden {
+    display: none !important;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.mt-2 {
+    margin-top: 2rem;
+}
+
+</style></head><body><div class="top-bar">FREE SHIPPING ON ORDERS OVER $75 — 30-DAY RETURNS</div><header><a href="#" class="logo" id="logoLink">STEP<span>STYLE</span></a><ul class="nav-links" id="navLinks"><li><a href="#" data-page="home" class="active">Home</a></li><li><a href="#" data-page="men">Men</a></li><li><a href="#" data-page="women">Women</a></li><li><a href="#" data-page="kids">Kids</a></li><li><a href="#" data-page="sports">Sports</a></li><li><a href="#" data-page="casual">Casual</a></li><li><a href="#" data-page="formal">Formal</a></li><li><a href="#" data-page="product">Product</a></li><li><a href="#" data-page="cart">Cart</a></li><li><a href="#" data-page="about">About</a></li><li><a href="#" data-page="contact">Contact</a></li></ul><div class="header-icons"><a href="#" id="headerCartIcon"><i class="fas fa-shopping-bag"></i><span class="cart-count"
+
+id="cartCount">0</span></a><a href="#"><i class="fas fa-heart"></i></a><a href="#"><i class="fas fa-user"></i></a></div></header><main id="app">< !-- dynamic content will be rendered here --></main><footer><p>© 2025 StepStyle Shoes — premium footwear for every step.</p><p style="margin-top:8px; font-size:0.8rem;">📧 hello@stepstyle.com | 📞+1 (800) 555-STEP</p></footer><script>(function () {
+
+        // ---------- DATA ----------
+        const products=[ {
+            id: 1, name: 'AeroGlide Black', category: 'men', price: 129.99, oldPrice: 159.99, discount: 19, icon: 'fa-shoe-prints', sizes: [7, 8, 9, 10, 11], gender: 'men'
+        }
+
+        ,
+        {
+        id: 2, name: 'CloudStep Runner', category: 'sports', price: 89.99, oldPrice: 119.99, discount: 25, icon: 'fa-running', sizes: [6, 7, 8, 9, 10], gender: 'unisex'
+    }
+
+    ,
+    {
+    id: 3, name: 'Velvet Luxe Heel', category: 'women', price: 149.99, oldPrice: 199.99, discount: 25, icon: 'fa-shoe-prints', sizes: [5, 6, 7, 8, 9], gender: 'women'
+}
+
+,
+{
+id: 4, name: 'Urban Trek Casual', category: 'casual', price: 79.99, oldPrice: 99.99, discount: 20, icon: 'fa-hiking', sizes: [7, 8, 9, 10, 11], gender: 'men'
+}
+
+,
+{
+id: 5, name: 'MiniStride Kids', category: 'kids', price: 49.99, oldPrice: 69.99, discount: 29, icon: 'fa-child', sizes: [1, 2, 3, 4, 5], gender: 'kids'
+}
+
+,
+{
+id: 6, name: 'Oxford Classic', category: 'formal', price: 189.99, oldPrice: 229.99, discount: 17, icon: 'fa-shoe-prints', sizes: [8, 9, 10, 11], gender: 'men'
+}
+
+,
+{
+id: 7, name: 'Stiletto Noir', category: 'women', price: 139.99, oldPrice: 179.99, discount: 22, icon: 'fa-shoe-prints', sizes: [5, 6, 7, 8], gender: 'women'
+}
+
+,
+{
+id: 8, name: 'TrailBlazer Sport', category: 'sports', price: 109.99, oldPrice: 139.99, discount: 21, icon: 'fa-running', sizes: [7, 8, 9, 10, 11, 12], gender: 'men'
+}
+
+,
+{
+id: 9, name: 'Suede Chelsea Boot', category: 'casual', price: 119.99, oldPrice: 149.99, discount: 20, icon: 'fa-shoe-prints', sizes: [7, 8, 9, 10], gender: 'men'
+}
+
+,
+{
+id: 10, name: 'Glitter Flats Kids', category: 'kids', price: 39.99, oldPrice: 54.99, discount: 27, icon: 'fa-star', sizes: [10, 11, 12, 13, 1], gender: 'kids'
+}
+
+,
+{
+id: 11, name: 'Derby Brown', category: 'formal', price: 159.99, oldPrice: 199.99, discount: 20, icon: 'fa-shoe-prints', sizes: [8, 9, 10, 11], gender: 'men'
+}
+
+,
+{
+id: 12, name: 'AirFlex Trainer', category: 'sports', price: 99.99, oldPrice: 129.99, discount: 23, icon: 'fa-running', sizes: [6, 7, 8, 9, 10, 11], gender: 'unisex'
+}
+
+,
+];
+
+// ---------- STATE ----------
+let cart=JSON.parse(localStorage.getItem('stepstyle_cart')) || [];
+let wishlist=JSON.parse(localStorage.getItem('stepstyle_wishlist')) || [];
+let currentPage='home';
+let currentFilter='all'; // for category pages
+let searchTerm='';
+let selectedProductId=1;
+
+// DOM elements
+const app=document.getElementById('app');
+const navLinks=document.querySelectorAll('.nav-links a');
+const cartCountSpan=document.getElementById('cartCount');
+const logoLink=document.getElementById('logoLink');
+const headerCartIcon=document.getElementById('headerCartIcon');
+
+// ---------- UTILS ----------
+function saveCart() {
+    localStorage.setItem('stepstyle_cart', JSON.stringify(cart));
+    updateCartCount();
+}
+
+function saveWishlist() {
+    localStorage.setItem('stepstyle_wishlist', JSON.stringify(wishlist));
+}
+
+function updateCartCount() {
+    const total=cart.reduce((sum, item)=> sum + item.quantity, 0);
+    cartCountSpan.textContent=total;
+}
+
+function formatPrice(num) {
+    return '$' + num.toFixed(2);
+}
+
+// ---------- RENDER HELPERS ----------
+function renderProductCard(product) {
+    const isWishlisted=wishlist.includes(product.id);
+
+    const sizeOptions=product.sizes.map(s=> `<option value="${s}" >$ {
+            s
+        }
+
+        </option>`).join('');
+
+    return ` <div class="product-card" data-product-id="${product.id}" > $ {
+        product.discount ? `<span class="product-badge" >-$ {
+            product.discount
+        }
+
+        %</span>` : ''
+    }
+
+    <button class="wishlist-btn ${isWishlisted ? 'active' : ''}" data-id="${product.id}" aria-label="Wishlist" > <i class="fas fa-heart" ></i> </button> <div class="product-image" > <i class="fas ${product.icon}" ></i> </div> <div class="product-info" > <span class="product-category" >$ {
+        product.category
+    }
+
+    </span> <div class="product-name" >$ {
+        product.name
+    }
+
+    </div> <div class="product-price" > <span class="current-price" >$ {
+        formatPrice(product.price)
+    }
+
+    </span> $ {
+        product.oldPrice ? `<span class="old-price" >$ {
+            formatPrice(product.oldPrice)
+        }
+
+        </span>` : ''
+    }
+
+    </div> <div class="product-actions" > <select class="size-select" data-id="${product.id}" >$ {
+        sizeOptions
+    }
+
+    </select> <button class="add-to-cart-btn" data-id="${product.id}" data-size="${product.sizes[0]}" ><i class="fas fa-shopping-bag" ></i> Add</button> </div> </div> </div> `;
+}
+
+function renderHome() {
+    const featured=products.slice(0, 8);
+
+    return ` <section class="hero" > <div class="hero-text" > <h1>Step into <br>premium comfort.</h1> <p>Discover the latest drops in sneakers, formal, and casual — crafted for every stride.</p> <a href="#" class="btn-primary" data-page="men" >Shop now →</a> </div> <div class="hero-image" ><i class="fas fa-shoe-prints" ></i></div> </section> <div class="section-title" >Featured shoes <a href="#" data-page="product" >View all</a></div> <div class="product-grid" id="featuredGrid" > $ {
+        featured.map(p=> renderProductCard(p)).join('')
+    }
+
+    </div> `;
+}
+
+function renderCategoryPage(category) {
+    let filtered=products;
+
+    if (category !=='all') {
+        filtered=products.filter(p=> p.category===category);
+    }
+
+    // apply search
+    if (searchTerm.trim() !=='') {
+        const term=searchTerm.toLowerCase();
+        filtered=filtered.filter(p=> p.name.toLowerCase().includes(term));
+    }
+
+    const title=category.charAt(0).toUpperCase() + category.slice(1) + ' shoes';
+
+    return ` <div class="section-title" >$ {
+        title
+    }
+
+    <span style="font-size:1rem;color:var(--mid-grey);" >$ {
+        filtered.length
+    }
+
+    items</span></div> <div class="filter-bar" > <div class="search-wrapper" > <input type="text" id="searchInput" placeholder="Search shoes..." value="${searchTerm}" > <button id="searchBtn" ><i class="fas fa-search" ></i></button> </div> <div class="filter-tabs" > <button class="filter-tab ${category === 'all' ? 'active' : ''}" data-cat="all" >All</button> <button class="filter-tab ${category === 'men' ? 'active' : ''}" data-cat="men" >Men</button> <button class="filter-tab ${category === 'women' ? 'active' : ''}" data-cat="women" >Women</button> <button class="filter-tab ${category === 'kids' ? 'active' : ''}" data-cat="kids" >Kids</button> <button class="filter-tab ${category === 'sports' ? 'active' : ''}" data-cat="sports" >Sports</button> <button class="filter-tab ${category === 'casual' ? 'active' : ''}" data-cat="casual" >Casual</button> <button class="filter-tab ${category === 'formal' ? 'active' : ''}" data-cat="formal" >Formal</button> </div> </div> <div class="product-grid" id="categoryGrid" > $ {
+        filtered.map(p=> renderProductCard(p)).join('')
+    }
+
+    </div> `;
+}
+
+function renderProductDetail() {
+    const product=products.find(p=> p.id===selectedProductId) || products[0];
+
+    const sizes=product.sizes.map(s=> `<button class="size-btn" data-size="${s}" >$ {
+            s
+        }
+
+        </button>`).join('');
+
+    return ` <div class="product-detail-wrapper" > <div class="detail-image" ><i class="fas ${product.icon}" ></i></div> <div class="detail-info" > <span class="product-category" >$ {
+        product.category
+    }
+
+    </span> <h1>$ {
+        product.name
+    }
+
+    </h1> <div class="detail-price" >$ {
+        formatPrice(product.price)
+    }
+
+    <span style="font-size:1rem; text-decoration:line-through; color:#888;" >$ {
+        product.oldPrice ? formatPrice(product.oldPrice) : ''
+    }
+
+    </span></div> <p style="color:var(--mid-grey);" >Premium materials, engineered for all-day comfort. A timeless silhouette with modern cushioning.</p> <div class="size-options" id="sizeOptions" >$ {
+        sizes
+    }
+
+    </div> <button class="btn-primary" id="detailAddToCart" style="width:100%;max-width:300px;" >Add to Cart</button> </div> </div> `;
+}
+
+function renderCartPage() {
+    if (cart.length===0) {
+        return `<div class="text-center mt-2" ><h2>Your cart is empty</h2><p style="margin:1rem 0;" >Browse our collection and add your favorites.</p><a href="#" class="btn-primary" data-page="home" >Continue shopping</a></div>`;
+    }
+
+    let total=0;
+
+    const itemsHtml=cart.map(item=> {
+            const prod=products.find(p=> p.id===item.productId) || {
+                name: 'Unknown', price: 0, icon: 'fa-shoe-prints'
+            }
+
+            ;
+            total +=prod.price * item.quantity;
+
+            return ` <div class="cart-item" data-cart-id="${item.productId}" data-size="${item.size}" > <div class="cart-item-image" ><i class="fas ${prod.icon}" ></i></div> <div class="cart-item-details" > <div class="cart-item-title" >$ {
+                prod.name
+            }
+
+            </div> <div class="cart-item-meta" >Size: $ {
+                item.size
+            }
+
+            | Qty: $ {
+                item.quantity
+            }
+
+            </div> </div> <div class="cart-item-price" >$ {
+                formatPrice(prod.price * item.quantity)
+            }
+
+            </div> <button class="remove-item" data-id="${item.productId}" data-size="${item.size}" ><i class="fas fa-trash-alt" ></i></button> </div> `;
+        }).join('');
+
+    return ` <div class="section-title" >Shopping cart</div> <div class="cart-container" > <div class="cart-items" >$ {
+        itemsHtml
+    }
+
+    </div> <div class="cart-summary" > <h3>Order summary</h3> <div class="summary-row" ><span>Subtotal</span><span>$ {
+        formatPrice(total)
+    }
+
+    </span></div> <div class="summary-row" ><span>Shipping</span><span>Free</span></div> <div class="summary-row summary-total" ><span>Total</span><span>$ {
+        formatPrice(total)
+    }
+
+    </span></div> <button class="btn-primary" style="width:100%; margin-top:1.5rem;" id="checkoutBtn" >Checkout →</button> </div> </div> `;
+}
+
+function renderAbout() {
+    return ` <div class="info-page" > <h1>About StepStyle</h1> <p style="font-size:1.1rem; color:var(--mid-grey);" >Founded in 2025, StepStyle is redefining footwear with premium materials, sustainable practices, and timeless design. We believe every step should feel effortless.</p> <div style="margin-top:2rem; font-size:4rem;" >👟</div> </div> `;
+}
+
+function renderContact() {
+    return ` <div class="info-page" > <h1>Contact us</h1> <p style="color:var(--mid-grey);" >We'd love to hear from you.</p>
+ <div class="contact-grid" > <div class="contact-card" ><i class="fas fa-envelope" ></i><h3>Email</h3><p>hello@stepstyle.com</p></div> <div class="contact-card" ><i class="fas fa-phone-alt" ></i><h3>Phone</h3><p>+1 (800) 555-STEP</p></div> <div class="contact-card" ><i class="fas fa-map-marker-alt" ></i><h3>Address</h3><p>123 Fashion Ave, NYC</p></div> </div> </div> `;
+}
+
+// ---------- MAIN ROUTER ----------
+function navigateTo(page, filterCategory=null) {
+    currentPage=page;
+    if (filterCategory) currentFilter=filterCategory;
+
+    // update active nav
+    navLinks.forEach(link=> {
+            c[ {
+                "@type": "Organization",
+                "@id": "https://example.com/#organization",
+                "name": "Your Brand",
+                "url": "https://example.com",
+                "logo": "https://example.com/logo.png",
+                "sameAs": [ "https://twitter.com/yourbrand",
+                "https://www.linkedin.com/company/yourbrand"
+                ]
+            }
+
+            ,
+            {
+
+            "@type": "Product",
+            "name": "Product Name",
+            "image": "https://example.com/product.jpg",
+            "description": "Product description",
+            "sku": "SKU-001",
+            "brand": {
+                "@type": "Brand", "name": "Your Brand"
+            }
+
+            ,
+            "offers": {
+                "@type": "Offer",
+                "url": "https://example.com/product",
+                "priceCurrency": "USD",
+                "price": "99.99",
+                "availability": "https://schema.org/InStock"
+            }
+        }
+
+        ,
+        {
+
+        "@type": "BreadcrumbList",
+        "itemListElement": [ {
+            "@type": "ListItem", "position": 1, "name": "Home", "item": "https://example.com"
+        }
+
+        ,
+        {
+        "@type": "ListItem", "position": 2, "name": "Products", "item": "https://example.com/products"
+    }
+
+    ,
+    {
+    "@type": "ListItem", "position": 3, "name": "Product Name", "item": "https://example.com/products/item"
+}
+
+]
+}
+
+]
+}
+
+</script> <hxml version="1.0" encoding="UTF-8" <urlset> x mlns="http://www.sitemaps.org/schemas/sitemap/0.9" > <url> <loc>https: //example.com/</loc>
+<lastmod>2026-12-08</lastmod> </url> </urlset>For a static website (HTML/CSS/JS/images) to deploy on Vercel, you generally **do not need to create `vercel.json`** as long as the file structure is correct and the homepage is named `index.html` at the project root. Vercel automatically recognizes static files and handles path resolution and CDN distribution without additional build steps. ### 1. Project Preparation for Vercel Before deployment, ensure the following structure: * **Homepage**: The root directory must contain `index.html`. Vercel defaults to serving this file as the homepage. * **Paths**: Ensure CSS, JS, and image references use **relative paths** (e.g., `./css/style.css` or `images/logo.png`), avoiding absolute paths like `C:\...` or `/Users/...`. * **No unnecessary build tools**: Pure static sites do not require `package.json` or build commands. Vercel will directly treat these files as static resources for deployment. * **`vercel.json`**: This is only needed when you require custom routing, redirects, or specific headers. For basic static sites, **no file creation is needed**. ### 2. How to Import a GitHub Repository into Vercel 1. Push local code to a GitHub repository (ensure `.gitignore` excludes system junk files). 2. Log in to the Vercel Dashboard and click **"Add New..." ** → **"Project" **. 3. In the "Import Git Repository" list, find your repository and click **"Import" **. 4. In the configuration page: * **Framework Preset**: Select **"Other" ** (or Vercel may automatically recognize it as a static site). * **Build Command**: Leave blank. * **Output Directory**: Leave blank (or fill in `.`). 5. Click **"Deploy" **. ### 3. How to Deploy the Website * **Automatic deployment**: After the initial import, every time you push code to the GitHub main branch, Vercel will automatically trigger a new deployment. * **Manual deployment (optional)**: If you do not want to connect GitHub, you can directly drag the project folder to [vercel.com/drop](https: //vercel.com/drop) to complete a one-time deployment, but subsequent updates
+    will require re-dragging. ### 4. How to Obtain the Live Vercel URL After deployment is complete, you can obtain the URL in the following locations: * **Dashboard**: On the project overview page, the top domain name (typically `project-name.vercel.app`) is your production URL. * **Deployment logs**: After the deployment success screen appears, the generated live link will be displayed. * **CLI**: If deployed using the command line, the terminal will directly output the URL. ### 5. How to Connect the Vercel URL to Google Search Console **Note**: Google Search Console has limited support for `*.vercel.app` subdomains (because you do not control the DNS of the `vercel.app` top-level domain). It is recommended to use a **URL Prefix** property instead of a Domain property, or bind a custom domain first. 1. Log in to [Google Search Console](https: //search.google.com/search-console).
+        2. Click **"Add Property" **. 3. Select **"URL Prefix" ** (not "Domain"), and enter your complete Vercel URL (e.g.,
+            `https: //your-project.vercel.app/`).
+            4. Click **"Continue" **. ### 6. How to Verify Ownership Using HTML Meta Tag 1. In the Search Console verification page, expand the **"HTML tag" ** section and copy the ` <meta name="google-site-verification" content="..." />` code provided. 2. Open the `index.html` in the local project root directory. 3. Paste the code into the ` <head>` tag (it is recommended to place it before `</head>`). 4. Save the file, commit, and push to GitHub, waiting for Vercel to automatically redeploy. 5. After confirming that the online page source code contains this tag, return to Search Console and click **"Verify" **. ### 7. How to Submit sitemap.xml 1. **Ensure the file exists**: Create a `sitemap.xml` in the project root directory (which will be deployed to the website root by Vercel), containing the URL list of the website. 2. **Accessibility check**: Visit `https: //your-project.vercel.app/sitemap.xml` to confirm that the browser can
+            directly open and display the XML content. 3. **Submit**: * In the left menu of Google Search Console, click **"Sitemaps" **. * In the "Add a new sitemap" input box, enter `sitemap.xml` (if the file is in the root directory). * Click **"Submit" **. * After successful submission, the status will display as "Success"(if it is a pure static small website,
+                Google may also automatically crawl it, but manual submission helps to discover faster). * < !DOCTYPE html> <html lang="en" > <head> <meta charset="UTF-8" > <meta name="viewport" content="width=device-width, initial-scale=1.0" > <title>Stride | Footwear for every step</title> <link rel="stylesheet" href="style.css" > < !-- Font Awesome for icons (optional but used for cart) --> <link rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" > </head> <body> < !-- HEADER (shared across pages, but we keep it inline for simplicity; script will handle dynamic active states) --> <header class="site-header" > <div class="container header-inner" > <a href="index.html" class="logo" >Stride<span>.</span></a> <nav class="main-nav" > <ul class="nav-list" > <li><a href="index.html" >Home</a></li> <li><a href="men.html" >Men</a></li> <li><a href="women.html" >Women</a></li> <li><a href="kids.html" >Kids</a></li> <li><a href="sports.html" >Sports</a></li> <li><a href="casual.html" >Casual</a></li> <li><a href="formal.html" >Formal</a></li> <li><a href="product.html" >Product</a></li> <li><a href="cart.html" class="cart-link" ><i class="fas fa-shopping-bag" ></i> <span id="cart-count" >0</span></a></li> <li><a href="about.html" >About</a></li> <li><a href="contact.html" >Contact</a></li> </ul> <button class="mobile-toggle" aria-label="Menu" ><i class="fas fa-bars" ></i></button> </nav> </div> </header> <main> < !-- HOME PAGE content (index.html) — but since this file is index.html, we show homepage --> <section class="hero" > <div class="container hero-content" > <h1>Step into comfort, <br> walk with style.</h1> <p>Discover the latest collection of premium footwear for men, women, and kids.</p> <a href="product.html" class="btn-primary" >Shop Now <i class="fas fa-arrow-right" ></i></a> </div> </section> <section class="featured-categories container" > <h2>Shop by Category</h2> <div class="category-grid" > <a href="men.html" class="category-card" ><i class="fas fa-male" ></i><span>Men</span></a> <a href="women.html" class="category-card" ><i class="fas fa-female" ></i><span>Women</span></a> <a href="kids.html" class="category-card" ><i class="fas fa-child" ></i><span>Kids</span></a> <a href="sports.html" class="category-card" ><i class="fas fa-running" ></i><span>Sports</span></a> <a href="casual.html" class="category-card" ><i class="fas fa-shoe-prints" ></i><span>Casual</span></a> <a href="formal.html" class="category-card" ><i class="fas fa-briefcase" ></i><span>Formal</span></a> </div> </section> <section class="featured-products container" > <h2>Trending Now</h2> <div class="product-grid" id="featured-products" > < !-- Products will be injected by JavaScript --> </div> </section> </main> <footer class="site-footer" > <div class="container footer-grid" > <div class="footer-col" > <h3>Stride<span>.</span></h3> <p>Premium footwear designed for comfort and style. Every step matters.</p> </div> <div class="footer-col" > <h4>Shop</h4> <ul> <li><a href="men.html" >Men</a></li> <li><a href="women.html" >Women</a></li> <li><a href="kids.html" >Kids</a></li> <li><a href="sports.html" >Sports</a></li> <li><a href="casual.html" >Casual</a></li> <li><a href="formal.html" >Formal</a></li> </ul> </div> <div class="footer-col" > <h4>Help</h4> <ul> <li><a href="about.html" >About Us</a></li> <li><a href="contact.html" >Contact</a></li> <li><a href="cart.html" >Cart</a></li> </ul> </div> <div class="footer-col" > <h4>Follow Us</h4> <div class="socials" > <a href="#" ><i class="fab fa-instagram" ></i></a> <a href="#" ><i class="fab fa-facebook" ></i></a> <a href="#" ><i class="fab fa-twitter" ></i></a> </div> </div> </div> <div class="footer-bottom container" > <p>&copy; 2025 Stride. All rights reserved.</p> </div> </footer> <script src="script.js" ></script> </body> </html> <html>
