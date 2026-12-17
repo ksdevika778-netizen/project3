@@ -1344,10 +1344,11 @@
             }
 
             function syncUrl(page, productId) {
+                const prod = products.find(p => p.id === Number(productId));
                 try {
                     const url = new URL(window.location.href);
-                    if (page === "product" && productId) {
-                        url.searchParams.set("product", String(productId));
+                    if (page === "product" && prod) {
+                        url.searchParams.set("product", prod.slug);
                         url.searchParams.delete("page");
                     } else if (page !== "home") {
                         url.searchParams.set("page", page);
@@ -1356,9 +1357,9 @@
                         url.searchParams.delete("product");
                         url.searchParams.delete("page");
                     }
-                    window.history.pushState({ page, productId }, "", url.toString());
+                    window.history.pushState({ page, productId: prod ? prod.id : null }, "", url.toString());
                 } catch (e) {
-                    if (page === "product" && productId) window.location.hash = "product-" + productId;
+                    if (page === "product" && prod) window.location.hash = "product-" + prod.slug;
                 }
             }
 
@@ -1546,19 +1547,23 @@
 
             function loadFromUrl() {
                 const params = new URLSearchParams(window.location.search);
-                const prodParam = Number(params.get("product"));
+                const prodParam = params.get("product");
                 const pageParam = params.get("page");
-                if (prodParam && products.some(p => p.id === prodParam)) {
-                    selectedProductId = prodParam;
+                const matched = findProductByParam(prodParam);
+                if (matched) {
+                    selectedProductId = matched.id;
                     selectedDetailSize = null;
                     selectedDetailColor = null;
                     currentPage = "product";
                 } else if (pageParam) {
                     currentPage = pageParam;
                 } else if (window.location.hash && window.location.hash.startsWith("#product-")) {
-                    const hashId = Number(window.location.hash.replace("#product-", ""));
-                    if (products.some(p => p.id === hashId)) {
-                        selectedProductId = hashId;
+                    const hashVal = window.location.hash.replace("#product-", "");
+                    const hashMatch = findProductByParam(hashVal);
+                    if (hashMatch) {
+                        selectedProductId = hashMatch.id;
+                        selectedDetailSize = null;
+                        selectedDetailColor = null;
                         currentPage = "product";
                     }
                 } else {
